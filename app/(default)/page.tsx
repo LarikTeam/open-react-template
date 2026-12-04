@@ -192,7 +192,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-24 sm:py-28">
+      <section id="approach" className="py-24 sm:py-28">
         <div className="mx-auto grid max-w-6xl gap-14 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
           <div>
             <p className="text-xs font-semibold tracking-[0.2em] text-blue-300">A CLEARER WAY FORWARD</p>
